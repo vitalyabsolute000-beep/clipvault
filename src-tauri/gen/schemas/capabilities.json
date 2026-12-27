@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Capability for the main and panel windows","local":true,"windows":["main","panel"],"permissions":["core:default","opener:default","global-shortcut:default"]}}

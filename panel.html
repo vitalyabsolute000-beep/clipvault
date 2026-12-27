@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ClipVault Quick Search</title>
+    <script type="module" src="/src/panel.ts" defer></script>
+  </head>
+  <body class="panel-body">
+    <div class="panel-card">
+      <div class="panel-search">
+        <span id="search-icon"></span>
+        <input id="search" type="text" autocomplete="off" spellcheck="false" />
+        <span class="keycap">Esc</span>
+      </div>
+      <div class="panel-list">
+        <div class="rows" id="rows"></div>
+        <div class="empty" id="empty" hidden></div>
+      </div>
+      <div class="panel-foot">
+        <span class="keycap">↑↓</span><span id="foot-nav"></span>
+        <span class="keycap">Enter</span><span id="foot-copy"></span>
+        <span class="spacer"></span>
+        <span class="meta">Ctrl+Shift+V</span>
+      </div>
+    </div>
+  </body>
+</html>
