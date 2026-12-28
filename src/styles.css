@@ -273,14 +273,19 @@ input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
 .paused-note { color: var(--accent); font-weight: 500; }
 
 /* ---------- panel window ---------- */
+/* The window is transparent, so the card's shadow is painted inside the
+   window's own bounds. Keep the transparent margin larger than the shadow's
+   reach (offset + blur); otherwise the shadow is clipped at the window edge
+   and shows up as a faint straight frame outside the rounded card. */
 .panel-body { background: transparent; overflow: hidden; }
 .panel-card {
   position: relative;
-  margin: 8px; height: calc(100vh - 16px);
+  margin: 20px; height: calc(100vh - 40px);
   display: flex; flex-direction: column;
   background: var(--surface); color: var(--text);
   border: 1px solid var(--border-strong); border-radius: 16px;
-  box-shadow: var(--shadow); overflow: hidden;
+  box-shadow: 0 6px 20px rgb(24 23 20 / 0.16), 0 1px 4px rgb(24 23 20 / 0.08);
+  overflow: hidden;
   animation: panel-in 120ms ease-out;
 }
 @keyframes panel-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }

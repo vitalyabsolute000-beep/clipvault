@@ -6,6 +6,25 @@ A small Windows tray app that remembers everything you copy — text, code, link
 
 Status: MVP prototype (v0.2.0). Built to be used daily and judged by whether it earns a permanent place in the tray.
 
+## Screenshots
+
+![ClipVault main window: clipboard history with image, link and text items, stats and settings on the right](docs/screenshots/main-window.png)
+
+*Main window — full history with search, stats and settings. Everything stays
+in the local database across shutdowns and reboots; nothing is uploaded
+anywhere.*
+
+![ClipVault quick-search panel opened with Ctrl+Shift+V, showing recent items with kind tags and timestamps](docs/screenshots/quick-search.png)
+
+*Quick-search panel (`Ctrl+Shift+V`) — recent items with kind tags (image,
+link, text) and timestamps. Arrow keys to navigate, `Enter` to copy, `Esc`
+to close. Items copied before a reboot are still here after it.*
+
+![ClipVault settings: history limit, autostart, sort of capture options, theme and interface language](docs/screenshots/settings.png)
+
+*Settings — history limit or unlimited, start with Windows, capture options,
+theme and interface language. Data folder can be opened straight from here.*
+
 ## What it does
 
 - Watches the clipboard in the background and saves text and images locally

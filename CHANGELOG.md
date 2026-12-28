@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Fixed the quick-search panel shadow being clipped at the window edge, which showed up as a faint straight frame outside the rounded card
+
 ## 0.2.0
 
 - Custom dropdown menus with a smooth opening animation (language, theme)

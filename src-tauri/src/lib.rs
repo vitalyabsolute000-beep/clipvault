@@ -328,7 +328,7 @@ fn create_panel(app: &tauri::App) -> tauri::Result<()> {
         WebviewUrl::App("panel.html".into()),
     )
     .title("ClipVault Quick Search")
-    .inner_size(640.0, 460.0)
+    .inner_size(680.0, 500.0)
     .decorations(false)
     .transparent(true)
     .shadow(false)
